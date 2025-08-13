@@ -1,0 +1,57 @@
+
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>アラフィフ新井博子の韓国ガイド</title>
+<style>
+:root{--accent:#2ecc71; --accent-deep:#27ae60; --ink:#0f2b1f; --muted:#3c6f5a; --shadow: 0 12px 28px rgba(46,204,113,.18)}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,#eafff3 0%,#f7fff9 100%);color:var(--ink);
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans JP","Hiragino Kaku Gothic ProN","Helvetica Neue",Arial,sans-serif}
+.header{padding:38px 20px 6px;max-width:1100px;margin:0 auto;}
+.header h1{margin:0 0 6px;font-size:28px;font-weight:850;color:#0e3b29}
+.header p{margin:0;color:#2a7a57;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;max-width:1100px;padding:16px 20px 30px;margin:0 auto;}
+.card{position:relative;border-radius:16px;overflow:hidden;background:#def7eb;min-height:220px;box-shadow:var(--shadow)}
+.card img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(1.05) contrast(1.02) brightness(.96)}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.32) 76%, rgba(0,0,0,.6) 100%)}
+.badge{position:absolute;top:10px;left:10px;background:var(--accent-deep);color:#fff;padding:5px 9px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.05em;z-index:2}
+.title{position:absolute;left:14px;bottom:38px;z-index:2;color:#fff;font-weight:900;font-size:20px;line-height:1.1;text-shadow:0 2px 10px rgba(0,0,0,.35)}
+.subtitle{position:absolute;left:14px;bottom:12px;color:#eafff3;z-index:2;font-size:12px}
+a.stretch{position:absolute;inset:0;z-index:3;display:block;text-indent:-9999px}
+</style>
+</head>
+<body>
+  <header class="header">
+    <h1>アラフィフ新井博子の韓国ガイド</h1>
+    <p>美容もグルメもホテルも全部リアル口コミ！</p>
+  </header>
+
+  <main class="grid">
+    <article class="card">
+      <span class="badge">BEAUTY</span>
+      <img src="img/beauty.webp" alt="美容クリニックのロビー" loading="lazy">
+      <h2 class="title">韓国美容医療・ガチ口コミ（忖度なし）</h2>
+      <p class="subtitle">本音レビューと各院リンク</p>
+      <a class="stretch" href="beauty_clinics.html">美容へ</a>
+    </article>
+
+    <article class="card">
+      <span class="badge">GOURMET</span>
+      <img src="img/gourmet.webp" alt="カンジャンケジャン" loading="lazy">
+      <h2 class="title">韓国グルメレビュー</h2>
+      <p class="subtitle">エリア別・実食ログ</p>
+      <a class="stretch" href="seoul_gourmet.html">グルメへ</a>
+    </article>
+
+    <article class="card">
+      <span class="badge">HOTEL</span>
+      <img src="img/hotel.webp" alt="ホテルのロビー/看板" loading="lazy">
+      <h2 class="title">ホテル滞在記録＆口コミ</h2>
+      <p class="subtitle">立地/設備/推しポイント</p>
+      <a class="stretch" href="seoul_hotels.html">ホテルへ</a>
+    </article>
+  </main>
+</body>
+</html>
